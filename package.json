@@ -1,0 +1,12 @@
+{
+  "name": "@ogre0403/skills",
+  "version": "0.1.0",
+  "description": "Personal tool skills collection — reusable Agent Skills (agentskills.io spec)",
+  "keywords": ["agent-skills", "skills", "opencode", "claude-code", "codex", "cursor"],
+  "license": "MIT",
+  "author": "Jimmy Chuang <ogre0403@gmail.com>",
+  "type": "module",
+  "files": ["skills", "README.md", "LICENSE"],
+  "engines": {"node": ">=22.20.0"},
+  "scripts": {"prepare": "skills sync -y || true"}
+}
